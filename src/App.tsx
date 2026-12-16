@@ -174,7 +174,6 @@ const services = [
   ['02', 'Frontend engineering'],
   ['03', 'Backend & APIs'],
   ['04', 'UI/UX design'],
-  ['05', 'Data analytics'],
 ]
 
 function App() {
